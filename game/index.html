@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Clockmaker's Last Key — a point-and-click adventure</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body {
+    margin: 0;
+    background: #14100b;
+    color: #f4e9c8;
+    font-family: Georgia, 'Times New Roman', serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+  }
+  header { text-align: center; padding: 18px 12px 8px; }
+  h1 { margin: 0; font-size: 26px; letter-spacing: 0.5px; }
+  header p { margin: 6px 0 0; color: #c9a227; font-style: italic; font-size: 15px; }
+  #game { display: block; width: 960px; max-width: 96vw; height: auto; cursor: pointer; border: 2px solid #6b5a38; border-radius: 6px; background: #241a10; }
+  #status { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  footer { padding: 12px; color: #8a8570; font-size: 13px; text-align: center; max-width: 960px; }
+  footer b { color: #d9b96a; }
+</style>
+</head>
+<body>
+<header>
+  <h1>The Clockmaker's Last Key</h1>
+  <p>A point-and-click adventure — click to walk, click things to use them.</p>
+</header>
+<canvas id="game" width="960" height="600"></canvas>
+<p id="status" aria-live="polite"></p>
+<footer>
+  <b>How to play:</b> click the floor to walk. Click a glowing hotspot to look at it or use it.
+  Click an inventory item, then click a hotspot to use the item there. Walk through the
+  door arrows (&lsaquo; &rsaquo;) to visit the study and the garden. Wind the Grand Clock before midnight.
+</footer>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
